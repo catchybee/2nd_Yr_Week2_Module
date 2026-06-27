@@ -1,0 +1,36 @@
+html{
+    background-color: antiquewhite
+}
+
+table{
+    height: 300px;
+    width: 300px;
+}
+
+table,td,tr,th{
+    border: 2px solid black;
+    text-align: center;
+}
+
+h2{
+    color: darkslategrey;
+    background-color: chartreuse;
+    text-align: center;
+}
+
+h3{
+    color: brown;
+    background-color: aqua;
+    text-decoration: solid;
+}
+
+.main{
+    color:sienna ;
+}
+
+#D{
+    border: 5px solid ;
+    margin: 10px;
+    background-color :tan;
+    height: 200px;
+}
